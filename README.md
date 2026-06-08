@@ -257,5 +257,4 @@ python scripts/03_process_and_merge.py
 | 기상 관측 지점 | 전국 AWS 561개 지점 |
 | 최종 행 수 | 330,924행 |
 | 기상 매칭률 | 97.4% |
-#   t i m e _ s e r i e s _ d a t a  
- 
+#

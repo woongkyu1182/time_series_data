@@ -1,0 +1,9 @@
+- generic [ref=e5]:
+  - paragraph [ref=e6]:
+    - img "공사중" [ref=e7]
+  - heading "방문하시려는 페이지의 주소가 잘못 입력되었거나 페이지의 주소가 변경 혹은 삭제되어 요청하신 페이지를 찾을 수 없습니다." [level=2] [ref=e8]:
+    - text: 방문하시려는 페이지의 주소가 잘못 입력되었거나
+    - text: 페이지의 주소가 변경 혹은 삭제되어 요청하신 페이지를 찾을 수 없습니다.
+  - link "메인으로가기" [ref=e9] [cursor=pointer]:
+    - /url: /
+  - paragraph

@@ -1,0 +1,256 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic:
+      - strong [ref=e4]: 바로가기 목록
+      - list:
+        - listitem:
+          - link "주메뉴 바로가기":
+            - /url: "#gnb"
+        - listitem:
+          - link "본문 바로가기":
+            - /url: "#contents"
+    - generic [ref=e6]:
+      - heading "기상청 기상자료개방포털" [level=1] [ref=e7]:
+        - link "기상청 기상자료개방포털" [ref=e8] [cursor=pointer]:
+          - /url: /cmmn/main.do
+          - img "기상청" [ref=e9]
+          - img "기상자료개방포털" [ref=e10]
+      - generic [ref=e11]:
+        - link "국가기후데이터센터 소개" [ref=e12] [cursor=pointer]:
+          - /url: /cmmn/static/staticPage.do?page=orgIntro&pgmNo=700
+        - list [ref=e13]:
+          - link "기상자료개방포털이란?" [ref=e14] [cursor=pointer]:
+            - /url: /cmmn/static/staticPage.do?page=intro
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - button "글자 크게 보기" [ref=e17] [cursor=pointer]:
+              - generic [ref=e18]: 글자 크게 보기
+          - listitem [ref=e19]:
+            - button "글자 작게 보기" [ref=e20] [cursor=pointer]:
+              - generic [ref=e21]: 글자 작게 보기
+        - list [ref=e22]:
+          - listitem [ref=e23]:
+            - link "마이페이지" [ref=e24] [cursor=pointer]:
+              - /url: /mypage/member/updateMyInfo.do?pgmNo=76
+          - listitem [ref=e25]:
+            - link "로그아웃" [ref=e26] [cursor=pointer]:
+              - /url: /login/logout.do
+          - listitem [ref=e27]:
+            - link "사이트맵" [ref=e28] [cursor=pointer]:
+              - /url: /cmmn/siteMap.do
+          - listitem [ref=e29]:
+            - link "즐겨찾기" [ref=e30] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=e31]:
+            - link "ENG(info)" [ref=e32] [cursor=pointer]:
+              - /url: /resources/html/en/aowdp.html
+    - generic [ref=e35]:
+      - generic [ref=e36]: 통합 검색
+      - generic [ref=e37]:
+        - textbox "통합 검색" [ref=e39]:
+          - /placeholder: "'관측'을 검색하세요"
+        - button "검색" [ref=e40] [cursor=pointer]:
+          - generic [ref=e41]: 검색
+      - generic [ref=e42]:
+        - generic [ref=e43]: 인기 검색어
+        - combobox "인기 검색어" [ref=e44] [cursor=pointer]:
+          - option "인기검색어" [selected]
+          - option "1. 종관기상관측(ASOS)"
+          - option "3. 방재기상관측(AWS)"
+          - option "4. 폭염"
+          - option "5. 공공기관 기상관측"
+          - option "6. 표준강수지수"
+          - option "7. 해양기상부이"
+          - option "8. 태풍정보"
+          - option "9. 레윈존데"
+          - option "10. 기상특보"
+        - button "검색" [ref=e45] [cursor=pointer]:
+          - generic [ref=e46]: 검색
+    - navigation [ref=e47]:
+      - heading "사이트 메뉴" [level=2] [ref=e48]
+      - generic [ref=e49]:
+        - list [ref=e50]:
+          - listitem [ref=e51]:
+            - link "데이터" [ref=e52] [cursor=pointer]:
+              - /url: /data/grnd/selectAsosRltmList.do?pgmNo=36
+            - text: "- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -"
+          - listitem [ref=e53]:
+            - link "API" [ref=e54] [cursor=pointer]:
+              - /url: https://apihub.kma.go.kr
+          - listitem [ref=e55]:
+            - link "기후통계분석" [ref=e56] [cursor=pointer]:
+              - /url: /stcs/grnd/grndTaList.do?pgmNo=70
+            - text: "- - - - - - - - - - - - - - - - - - - - - - - - - - -"
+          - listitem [ref=e57]:
+            - link "간행물" [ref=e58] [cursor=pointer]:
+              - /url: /data/publication/publicationAsosList.do?pgmNo=143
+            - text: "- - - - - - - - - - - -"
+          - listitem [ref=e59]:
+            - link "소통과 참여" [ref=e60] [cursor=pointer]:
+              - /url: /community/board/selectBoardList.do?bbrdTypeNo=2&pgmNo=40
+          - listitem [ref=e61]:
+            - link "기상현상증명" [ref=e62] [cursor=pointer]:
+              - /url: http://minwon.kma.go.kr
+        - link "전체메뉴 열기/닫기" [ref=e63] [cursor=pointer]:
+          - /url: javascript:;
+          - generic [ref=e64]: 전체메뉴 열기/닫기
+  - generic [ref=e66]:
+    - generic [ref=e67]:
+      - heading "데이터" [level=3] [ref=e68]
+      - navigation [ref=e69]:
+        - list [ref=e70]:
+          - listitem [ref=e71]:
+            - link "기상관측" [ref=e72] [cursor=pointer]:
+              - /url: "#"
+            - link "닫기" [ref=e73] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e74]: 닫기
+            - list [ref=e75]:
+              - listitem [ref=e76]:
+                - link "지상" [ref=e77] [cursor=pointer]:
+                  - /url: "#"
+                - link "닫기" [ref=e78] [cursor=pointer]:
+                  - /url: javascript:;
+                - list [ref=e79]:
+                  - listitem [ref=e80]:
+                    - link "- 종관기상관측(ASOS)" [ref=e81] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=e82]:
+                    - link "- 방재기상관측(AWS)" [ref=e83] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=e84]:
+                    - link "- 농업기상관측(AAOS)" [ref=e85] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=e86]:
+                    - link "- 북한기상관측" [ref=e87] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=e88]:
+                    - link "- 공공기관 기상관측" [ref=e89] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=e90]:
+                    - link "- 계절관측" [ref=e91] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=e92]:
+                    - link "- 황사관측(PM10)" [ref=e93] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=e94]:
+                    - link "- 낙뢰관측" [ref=e95] [cursor=pointer]:
+                      - /url: "#"
+              - listitem [ref=e96]:
+                - link "해양" [ref=e97] [cursor=pointer]:
+                  - /url: "#"
+                - link "열기" [ref=e98] [cursor=pointer]:
+                  - /url: javascript:;
+                - text: "- - -"
+              - listitem [ref=e99]:
+                - link "고층" [ref=e100] [cursor=pointer]:
+                  - /url: "#"
+                - link "열기" [ref=e101] [cursor=pointer]:
+                  - /url: javascript:;
+                - text: "- -"
+              - listitem [ref=e102]:
+                - link "항공" [ref=e103] [cursor=pointer]:
+                  - /url: "#"
+                - link "열기" [ref=e104] [cursor=pointer]:
+                  - /url: javascript:;
+                - text: "-"
+              - listitem [ref=e105]:
+                - link "세계기상전문(GTS)" [ref=e106] [cursor=pointer]:
+                  - /url: "#"
+                - link "열기" [ref=e107] [cursor=pointer]:
+                  - /url: javascript:;
+                - text: "- - - - - -"
+          - listitem [ref=e108]:
+            - link "기상위성" [ref=e109] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e110] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e111]: 열기
+          - listitem [ref=e112]:
+            - link "레이더" [ref=e113] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e114] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e115]: 열기
+          - listitem [ref=e116]:
+            - link "기상예보" [ref=e117] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e118] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e119]: 열기
+            - text: "- - - - - - - - - - - -"
+          - listitem [ref=e120]:
+            - link "수치모델" [ref=e121] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e122] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e123]: 열기
+            - text: "- - - - - - - - - - - - - -"
+          - listitem [ref=e124]:
+            - link "기후" [ref=e125] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e126] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e127]: 열기
+            - text: "- - - - - - - - -"
+          - listitem [ref=e128]:
+            - link "응용기상" [ref=e129] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e130] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e131]: 열기
+            - text: "- - - - -"
+          - listitem [ref=e132]:
+            - link "지진화산" [ref=e133] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e134] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e135]: 열기
+            - text: "- -"
+          - listitem [ref=e136]:
+            - link "집중관측" [ref=e137] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e138] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e139]: 열기
+          - listitem [ref=e140]:
+            - link "날씨 이슈별 데이터" [ref=e141] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e142] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e143]: 열기
+          - listitem [ref=e144]:
+            - link "역사기후" [ref=e145] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e146] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e147]: 열기
+            - text: "- - -"
+          - listitem [ref=e148]:
+            - link "메타데이터" [ref=e149] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e150] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e151]: 열기
+            - text: "- - - -"
+          - listitem [ref=e152]:
+            - link "품질정보" [ref=e153] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e154] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e155]: 열기
+      - list [ref=e157]:
+        - listitem [ref=e158]:
+          - link "데이터 개방 오픈API" [ref=e159] [cursor=pointer]:
+            - /url: /api/selectApiList.do?pgmNo=42
+            - img "데이터 개방 오픈API" [ref=e160]
+    - generic [ref=e161]:
+      - list [ref=e163]:
+        - listitem [ref=e164]:
+          - link "Home" [ref=e165] [cursor=pointer]:
+            - /url: /cmmn/main.do
+        - listitem [ref=e166]: 데이터
+        - listitem [ref=e167]: 기상관측
+        - listitem [ref=e168]: 지상
+        - listitem [ref=e169]: 방재기상관측(AWS)
+      - heading "방재기상관측(AWS)" [level=2] [ref=e171]

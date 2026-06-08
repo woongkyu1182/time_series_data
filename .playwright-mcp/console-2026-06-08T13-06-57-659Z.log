@@ -1,0 +1,3 @@
+[     467ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://data.kma.go.kr/cmmn/main.do:0
+[     641ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://monitoring.kma.go.kr/matomo.js:0
+[     728ms] [LOG] api connected for g log !! @ https://data.kma.go.kr/resources/js/UserScriptConf.js:28

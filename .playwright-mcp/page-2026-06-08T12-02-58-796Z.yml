@@ -1,0 +1,744 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic:
+      - strong [ref=e4]: 바로가기 목록
+      - list:
+        - listitem:
+          - link "주메뉴 바로가기":
+            - /url: "#gnb"
+        - listitem:
+          - link "본문 바로가기":
+            - /url: "#contents"
+    - generic [ref=e6]:
+      - heading "기상청 기상자료개방포털" [level=1] [ref=e7]:
+        - link "기상청 기상자료개방포털" [ref=e8] [cursor=pointer]:
+          - /url: /cmmn/main.do
+          - img "기상청" [ref=e9]
+          - img "기상자료개방포털" [ref=e10]
+      - generic [ref=e11]:
+        - link "국가기후데이터센터 소개" [ref=e12] [cursor=pointer]:
+          - /url: /cmmn/static/staticPage.do?page=orgIntro&pgmNo=700
+        - list [ref=e13]:
+          - link "기상자료개방포털이란?" [ref=e14] [cursor=pointer]:
+            - /url: /cmmn/static/staticPage.do?page=intro
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - button "글자 크게 보기" [ref=e17] [cursor=pointer]:
+              - generic [ref=e18]: 글자 크게 보기
+          - listitem [ref=e19]:
+            - button "글자 작게 보기" [ref=e20] [cursor=pointer]:
+              - generic [ref=e21]: 글자 작게 보기
+        - list [ref=e22]:
+          - listitem [ref=e23]:
+            - link "로그인" [ref=e24] [cursor=pointer]:
+              - /url: /login/login.do
+          - listitem [ref=e25]:
+            - link "사이트맵" [ref=e26] [cursor=pointer]:
+              - /url: /cmmn/siteMap.do
+          - listitem [ref=e27]:
+            - link "즐겨찾기" [ref=e28] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=e29]:
+            - link "ENG(info)" [ref=e30] [cursor=pointer]:
+              - /url: /resources/html/en/aowdp.html
+    - generic [ref=e33]:
+      - generic [ref=e34]: 통합 검색
+      - generic [ref=e35]:
+        - textbox "통합 검색" [ref=e37]:
+          - /placeholder: "'관측'을 검색하세요"
+        - button "검색" [ref=e38] [cursor=pointer]:
+          - generic [ref=e39]: 검색
+      - generic [ref=e40]:
+        - generic [ref=e41]: 인기 검색어
+        - combobox "인기 검색어" [ref=e42] [cursor=pointer]:
+          - option "인기검색어" [selected]
+          - option "1. 종관기상관측(ASOS)"
+          - option "3. 방재기상관측(AWS)"
+          - option "4. 폭염"
+          - option "5. 공공기관 기상관측"
+          - option "6. 표준강수지수"
+          - option "7. 태풍정보"
+          - option "8. 해양기상부이"
+          - option "9. 레윈존데"
+          - option "10. 기상특보"
+        - button "검색" [ref=e43] [cursor=pointer]:
+          - generic [ref=e44]: 검색
+    - navigation [ref=e45]:
+      - heading "사이트 메뉴" [level=2] [ref=e46]
+      - generic [ref=e47]:
+        - list [ref=e48]:
+          - listitem [ref=e49]:
+            - link "데이터" [ref=e50] [cursor=pointer]:
+              - /url: /data/grnd/selectAsosRltmList.do?pgmNo=36
+            - text: "- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -"
+          - listitem [ref=e51]:
+            - link "API" [ref=e52] [cursor=pointer]:
+              - /url: https://apihub.kma.go.kr
+          - listitem [ref=e53]:
+            - link "기후통계분석" [ref=e54] [cursor=pointer]:
+              - /url: /stcs/grnd/grndTaList.do?pgmNo=70
+            - text: "- - - - - - - - - - - - - - - - - - - - - - - - - - -"
+          - listitem [ref=e55]:
+            - link "간행물" [ref=e56] [cursor=pointer]:
+              - /url: /data/publication/publicationAsosList.do?pgmNo=143
+            - text: "- - - - - - - - - - - -"
+          - listitem [ref=e57]:
+            - link "소통과 참여" [ref=e58] [cursor=pointer]:
+              - /url: /community/board/selectBoardList.do?bbrdTypeNo=2&pgmNo=40
+          - listitem [ref=e59]:
+            - link "기상현상증명" [ref=e60] [cursor=pointer]:
+              - /url: http://minwon.kma.go.kr
+        - link "전체메뉴 열기/닫기" [ref=e61] [cursor=pointer]:
+          - /url: javascript:;
+          - generic [ref=e62]: 전체메뉴 열기/닫기
+  - generic [ref=e64]:
+    - generic [ref=e65]:
+      - heading "데이터" [level=3] [ref=e66]
+      - navigation [ref=e67]:
+        - list [ref=e68]:
+          - listitem [ref=e69]:
+            - link "기상관측" [ref=e70] [cursor=pointer]:
+              - /url: "#"
+            - link "닫기" [ref=e71] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e72]: 닫기
+            - list [ref=e73]:
+              - listitem [ref=e74]:
+                - link "지상" [ref=e75] [cursor=pointer]:
+                  - /url: "#"
+                - link "닫기" [ref=e76] [cursor=pointer]:
+                  - /url: javascript:;
+                - list [ref=e77]:
+                  - listitem [ref=e78]:
+                    - link "- 종관기상관측(ASOS)" [ref=e79] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=e80]:
+                    - link "- 방재기상관측(AWS)" [ref=e81] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=e82]:
+                    - link "- 농업기상관측(AAOS)" [ref=e83] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=e84]:
+                    - link "- 북한기상관측" [ref=e85] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=e86]:
+                    - link "- 공공기관 기상관측" [ref=e87] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=e88]:
+                    - link "- 계절관측" [ref=e89] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=e90]:
+                    - link "- 황사관측(PM10)" [ref=e91] [cursor=pointer]:
+                      - /url: "#"
+                  - listitem [ref=e92]:
+                    - link "- 낙뢰관측" [ref=e93] [cursor=pointer]:
+                      - /url: "#"
+              - listitem [ref=e94]:
+                - link "해양" [ref=e95] [cursor=pointer]:
+                  - /url: "#"
+                - link "열기" [ref=e96] [cursor=pointer]:
+                  - /url: javascript:;
+                - text: "- - -"
+              - listitem [ref=e97]:
+                - link "고층" [ref=e98] [cursor=pointer]:
+                  - /url: "#"
+                - link "열기" [ref=e99] [cursor=pointer]:
+                  - /url: javascript:;
+                - text: "- -"
+              - listitem [ref=e100]:
+                - link "항공" [ref=e101] [cursor=pointer]:
+                  - /url: "#"
+                - link "열기" [ref=e102] [cursor=pointer]:
+                  - /url: javascript:;
+                - text: "-"
+              - listitem [ref=e103]:
+                - link "세계기상전문(GTS)" [ref=e104] [cursor=pointer]:
+                  - /url: "#"
+                - link "열기" [ref=e105] [cursor=pointer]:
+                  - /url: javascript:;
+                - text: "- - - - - -"
+          - listitem [ref=e106]:
+            - link "기상위성" [ref=e107] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e108] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e109]: 열기
+          - listitem [ref=e110]:
+            - link "레이더" [ref=e111] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e112] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e113]: 열기
+          - listitem [ref=e114]:
+            - link "기상예보" [ref=e115] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e116] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e117]: 열기
+            - text: "- - - - - - - - - - - -"
+          - listitem [ref=e118]:
+            - link "수치모델" [ref=e119] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e120] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e121]: 열기
+            - text: "- - - - - - - - - - - - - -"
+          - listitem [ref=e122]:
+            - link "기후" [ref=e123] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e124] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e125]: 열기
+            - text: "- - - - - - - - -"
+          - listitem [ref=e126]:
+            - link "응용기상" [ref=e127] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e128] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e129]: 열기
+            - text: "- - - - -"
+          - listitem [ref=e130]:
+            - link "지진화산" [ref=e131] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e132] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e133]: 열기
+            - text: "- -"
+          - listitem [ref=e134]:
+            - link "집중관측" [ref=e135] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e136] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e137]: 열기
+          - listitem [ref=e138]:
+            - link "날씨 이슈별 데이터" [ref=e139] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e140] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e141]: 열기
+          - listitem [ref=e142]:
+            - link "역사기후" [ref=e143] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e144] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e145]: 열기
+            - text: "- - -"
+          - listitem [ref=e146]:
+            - link "메타데이터" [ref=e147] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e148] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e149]: 열기
+            - text: "- - - -"
+          - listitem [ref=e150]:
+            - link "품질정보" [ref=e151] [cursor=pointer]:
+              - /url: "#"
+            - link "열기" [ref=e152] [cursor=pointer]:
+              - /url: javascript:;
+              - generic [ref=e153]: 열기
+      - list [ref=e155]:
+        - listitem [ref=e156]:
+          - link "데이터 개방 오픈API" [ref=e157] [cursor=pointer]:
+            - /url: /api/selectApiList.do?pgmNo=42
+            - img "데이터 개방 오픈API" [ref=e158]
+    - generic [ref=e159]:
+      - list [ref=e161]:
+        - listitem [ref=e162]:
+          - link "Home" [ref=e163] [cursor=pointer]:
+            - /url: /cmmn/main.do
+        - listitem [ref=e164]: 데이터
+        - listitem [ref=e165]: 기상관측
+        - listitem [ref=e166]: 지상
+        - listitem [ref=e167]: 방재기상관측(AWS)
+      - heading "방재기상관측(AWS) - 자료" [level=2] [ref=e169]
+      - generic [ref=e170]:
+        - generic [ref=e171]:
+          - heading "자료설명" [level=4] [ref=e173]
+          - generic [ref=e175]:
+            - paragraph [ref=e176]: 방재기상관측이란 지진 · 태풍 · 홍수 · 가뭄 등 기상현상에 따른 자연재해를 막기 위해 실시하는 지상관측을 말합니다.
+            - paragraph [ref=e177]: 관측 공백 해소 및 국지적인 기상 현상을 파악하기 위하여 전국 약 510여 지점에 자동기상관측장비(AWS)를 설치하여 자동으로 관측합니다.
+            - table "방재기상관측(AWS) 자료 설명 - 자료형태, 제공기간, 제공지점, 제공요소, 유의사항" [ref=e180]:
+              - caption [ref=e181]: 방재기상관측(AWS) 자료 설명 - 자료형태, 제공기간, 제공지점, 제공요소, 유의사항
+              - rowgroup [ref=e187]:
+                - row "자료형태 분, 시간(매정시), 일, 월, 연 제공기간 1997년~(지점별, 요소별 다름)" [ref=e188]:
+                  - rowheader "자료형태" [ref=e189]
+                  - cell "분, 시간(매정시), 일, 월, 연" [ref=e190]
+                  - rowheader "제공기간" [ref=e191]
+                  - cell "1997년~(지점별, 요소별 다름)" [ref=e192]
+                - row "제공지점 554개 제공요소 기온, 강수, 바람, 습도, 기압 등" [ref=e193]:
+                  - rowheader "제공지점" [ref=e194]
+                  - cell "554개" [ref=e195]
+                  - rowheader "제공요소" [ref=e196]
+                  - cell "기온, 강수, 바람, 습도, 기압 등" [ref=e197]
+                - 'row "유의사항 - 1회 조회 가능 최대 기간: 분 1일, 시간 1년, 일 10년, 월·연 제한 없음 (장기간 자료의 다운로드는 ''파일셋 조회'' 메뉴 이용) - 시간/분 자료에 대해 관측값의 정상 여부를 판단하는 품질검사 플래그(QC FLAG) 정보 제공 * 제공 요소: 바람, 습도, 기압 / 플래그 종류(의미): 0(정상), 1(오류), 9(결측) - 동일한 지점번호라도 기간별 위치가 다를 수 있으니, 해당 지점의 위경도 변경 이력 확인 바람 (메뉴 ''지점정보'' 이용) - 전일 자료는 당일 10시 이후 확인 가능" [ref=e198]':
+                  - rowheader "유의사항" [ref=e199]
+                  - 'cell "- 1회 조회 가능 최대 기간: 분 1일, 시간 1년, 일 10년, 월·연 제한 없음 (장기간 자료의 다운로드는 ''파일셋 조회'' 메뉴 이용) - 시간/분 자료에 대해 관측값의 정상 여부를 판단하는 품질검사 플래그(QC FLAG) 정보 제공 * 제공 요소: 바람, 습도, 기압 / 플래그 종류(의미): 0(정상), 1(오류), 9(결측) - 동일한 지점번호라도 기간별 위치가 다를 수 있으니, 해당 지점의 위경도 변경 이력 확인 바람 (메뉴 ''지점정보'' 이용) - 전일 자료는 당일 10시 이후 확인 가능" [ref=e200]':
+                    - paragraph [ref=e201]:
+                      - text: "- 1회 조회 가능 최대 기간: 분 1일, 시간 1년, 일 10년, 월·연 제한 없음 (장기간 자료의 다운로드는 '파일셋 조회' 메뉴 이용)"
+                      - text: "- 시간/분 자료에 대해 관측값의 정상 여부를 판단하는 품질검사 플래그(QC FLAG) 정보 제공"
+                      - text: "* 제공 요소: 바람, 습도, 기압 / 플래그 종류(의미): 0(정상), 1(오류), 9(결측)"
+                      - text: "- 동일한 지점번호라도 기간별 위치가 다를 수 있으니, 해당 지점의 위경도 변경 이력 확인 바람 (메뉴 '지점정보' 이용)"
+                    - paragraph [ref=e202]:
+                      - strong [ref=e203]: "- 전일 자료는 당일 10시 이후 확인 가능"
+        - generic [ref=e204]:
+          - strong [ref=e205]: 유형 선택
+          - list [ref=e206]:
+            - listitem [ref=e207]:
+              - link "자료" [ref=e208] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e209]:
+              - link "파일셋" [ref=e210] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e211]:
+          - heading "검색조건" [level=4] [ref=e213]
+          - generic [ref=e215]:
+            - generic [ref=e216]:
+              - generic [ref=e217]:
+                - term [ref=e218]: 자료형태
+                - definition [ref=e219]:
+                  - combobox "자료형태" [ref=e220] [cursor=pointer]:
+                    - option "시간 자료"
+                    - option "일 자료" [selected]
+                    - option "월 자료"
+                    - option "년 자료"
+                    - option "분 자료"
+              - generic [ref=e221]:
+                - term [ref=e222]: 기간
+                - definition [ref=e223]:
+                  - generic [ref=e224]:
+                    - generic [ref=e225]: 시작일 선택
+                    - textbox "시작일 선택" [ref=e226]:
+                      - /placeholder: "20201124"
+                      - text: "20180601"
+                    - button "달력 보기" [ref=e227] [cursor=pointer]:
+                      - img "달력 보기" [ref=e228]
+                  - generic [ref=e229]: 시작 시간
+                  - generic [ref=e231]: ~
+                  - generic [ref=e232]:
+                    - generic [ref=e233]: 종료일
+                    - textbox "종료일" [ref=e234]:
+                      - /placeholder: "20201125"
+                      - text: "20250930"
+                    - button "달력 보기" [ref=e235] [cursor=pointer]:
+                      - img "달력 보기" [ref=e236]
+                  - generic [ref=e237]: 종료 시간
+              - generic [ref=e239]:
+                - term [ref=e240]: 지점
+                - definition [ref=e241]:
+                  - button [ref=e242] [cursor=pointer]: 지도로 선택
+              - generic [ref=e243]:
+                - term [ref=e244]: 지명으로 가까운 지점 조회
+                - definition [ref=e245]:
+                  - button [ref=e246] [cursor=pointer]: 조회
+            - generic [ref=e247]:
+              - generic [ref=e253]:
+                - list
+                - list
+                - list [ref=e254]:
+                  - listitem [ref=e255]:
+                    - link "닫기" [ref=e256] [cursor=pointer]:
+                      - /url: javascript:;
+                      - generic [ref=e257]: 닫기
+                    - link "전체선택 안됨" [ref=e258]:
+                      - /url: javascript:;
+                    - generic "선택 안됨" [ref=e885] [cursor=pointer]:
+                      - generic [ref=e261]:
+                        - text: 전체
+                        - generic [ref=e262]: 선택 안됨
+                    - list [ref=e263]:
+                      - listitem [ref=e264]:
+                        - link "열기" [ref=e265] [cursor=pointer]:
+                          - /url: javascript:;
+                          - generic [ref=e266]: 열기
+                        - link "강원특별자치도선택 안됨" [ref=e267]:
+                          - /url: javascript:;
+                        - generic "선택 안됨" [ref=e886] [cursor=pointer]:
+                          - generic [ref=e270]:
+                            - text: 강원특별자치도
+                            - generic [ref=e271]: 선택 안됨
+                      - listitem [ref=e272]:
+                        - link "열기" [ref=e273] [cursor=pointer]:
+                          - /url: javascript:;
+                          - generic [ref=e274]: 열기
+                        - link "경기도선택 안됨" [ref=e275]:
+                          - /url: javascript:;
+                        - generic "선택 안됨" [ref=e887] [cursor=pointer]:
+                          - generic [ref=e278]:
+                            - text: 경기도
+                            - generic [ref=e279]: 선택 안됨
+                      - listitem [ref=e280]:
+                        - link "열기" [ref=e281] [cursor=pointer]:
+                          - /url: javascript:;
+                          - generic [ref=e282]: 열기
+                        - link "경상남도선택 안됨" [ref=e283]:
+                          - /url: javascript:;
+                        - generic "선택 안됨" [ref=e888] [cursor=pointer]:
+                          - generic [ref=e286]:
+                            - text: 경상남도
+                            - generic [ref=e287]: 선택 안됨
+                      - listitem [ref=e288]:
+                        - link "열기" [ref=e289] [cursor=pointer]:
+                          - /url: javascript:;
+                          - generic [ref=e290]: 열기
+                        - link "경상북도선택 안됨" [ref=e291]:
+                          - /url: javascript:;
+                        - generic "선택 안됨" [ref=e889] [cursor=pointer]:
+                          - generic [ref=e294]:
+                            - text: 경상북도
+                            - generic [ref=e295]: 선택 안됨
+                      - listitem [ref=e296]:
+                        - link "열기" [ref=e297] [cursor=pointer]:
+                          - /url: javascript:;
+                          - generic [ref=e298]: 열기
+                        - link "광주광역시선택 안됨" [ref=e299]:
+                          - /url: javascript:;
+                        - generic "선택 안됨" [ref=e890] [cursor=pointer]:
+                          - generic [ref=e302]:
+                            - text: 광주광역시
+                            - generic [ref=e303]: 선택 안됨
+                      - listitem [ref=e304]:
+                        - link "열기" [ref=e305] [cursor=pointer]:
+                          - /url: javascript:;
+                          - generic [ref=e306]: 열기
+                        - link "대구광역시선택 안됨" [ref=e307]:
+                          - /url: javascript:;
+                        - generic "선택 안됨" [ref=e891] [cursor=pointer]:
+                          - generic [ref=e310]:
+                            - text: 대구광역시
+                            - generic [ref=e311]: 선택 안됨
+                      - listitem [ref=e312]:
+                        - link "열기" [ref=e313] [cursor=pointer]:
+                          - /url: javascript:;
+                          - generic [ref=e314]: 열기
+                        - link "대전광역시선택 안됨" [ref=e315]:
+                          - /url: javascript:;
+                        - generic "선택 안됨" [ref=e892] [cursor=pointer]:
+                          - generic [ref=e318]:
+                            - text: 대전광역시
+                            - generic [ref=e319]: 선택 안됨
+                      - listitem [ref=e320]:
+                        - link "열기" [ref=e321] [cursor=pointer]:
+                          - /url: javascript:;
+                          - generic [ref=e322]: 열기
+                        - link "부산광역시선택 안됨" [ref=e323]:
+                          - /url: javascript:;
+                        - generic "선택 안됨" [ref=e893] [cursor=pointer]:
+                          - generic [ref=e326]:
+                            - text: 부산광역시
+                            - generic [ref=e327]: 선택 안됨
+                      - listitem [ref=e328]:
+                        - link "열기" [ref=e329] [cursor=pointer]:
+                          - /url: javascript:;
+                          - generic [ref=e330]: 열기
+                        - link "서울특별시선택 안됨" [ref=e331]:
+                          - /url: javascript:;
+                        - generic "선택 안됨" [ref=e894] [cursor=pointer]:
+                          - generic [ref=e334]:
+                            - text: 서울특별시
+                            - generic [ref=e335]: 선택 안됨
+                      - listitem [ref=e336]:
+                        - link "열기" [ref=e337] [cursor=pointer]:
+                          - /url: javascript:;
+                          - generic [ref=e338]: 열기
+                        - link "세종특별자치시선택 안됨" [ref=e339]:
+                          - /url: javascript:;
+                        - generic "선택 안됨" [ref=e895] [cursor=pointer]:
+                          - generic [ref=e342]:
+                            - text: 세종특별자치시
+                            - generic [ref=e343]: 선택 안됨
+                      - listitem [ref=e344]:
+                        - link "열기" [ref=e345] [cursor=pointer]:
+                          - /url: javascript:;
+                          - generic [ref=e346]: 열기
+                        - link "울산광역시선택 안됨" [ref=e347]:
+                          - /url: javascript:;
+                        - generic "선택 안됨" [ref=e896] [cursor=pointer]:
+                          - generic [ref=e350]:
+                            - text: 울산광역시
+                            - generic [ref=e351]: 선택 안됨
+                      - listitem [ref=e352]:
+                        - link "열기" [ref=e353] [cursor=pointer]:
+                          - /url: javascript:;
+                          - generic [ref=e354]: 열기
+                        - link "인천광역시선택 안됨" [ref=e355]:
+                          - /url: javascript:;
+                        - generic "선택 안됨" [ref=e897] [cursor=pointer]:
+                          - generic [ref=e358]:
+                            - text: 인천광역시
+                            - generic [ref=e359]: 선택 안됨
+                      - listitem [ref=e360]:
+                        - link "열기" [ref=e361] [cursor=pointer]:
+                          - /url: javascript:;
+                          - generic [ref=e362]: 열기
+                        - link "전라남도선택 안됨" [ref=e363]:
+                          - /url: javascript:;
+                        - generic "선택 안됨" [ref=e898] [cursor=pointer]:
+                          - generic [ref=e366]:
+                            - text: 전라남도
+                            - generic [ref=e367]: 선택 안됨
+                      - listitem [ref=e368]:
+                        - link "열기" [ref=e369] [cursor=pointer]:
+                          - /url: javascript:;
+                          - generic [ref=e370]: 열기
+                        - link "전북특별자치도선택 안됨" [ref=e371]:
+                          - /url: javascript:;
+                        - generic "선택 안됨" [ref=e899] [cursor=pointer]:
+                          - generic [ref=e374]:
+                            - text: 전북특별자치도
+                            - generic [ref=e375]: 선택 안됨
+                      - listitem [ref=e376]:
+                        - link "열기" [ref=e377] [cursor=pointer]:
+                          - /url: javascript:;
+                          - generic [ref=e378]: 열기
+                        - link "제주특별자치도선택 안됨" [ref=e379]:
+                          - /url: javascript:;
+                        - generic "선택 안됨" [ref=e900] [cursor=pointer]:
+                          - generic [ref=e382]:
+                            - text: 제주특별자치도
+                            - generic [ref=e383]: 선택 안됨
+                      - listitem [ref=e384]:
+                        - link "열기" [ref=e385] [cursor=pointer]:
+                          - /url: javascript:;
+                          - generic [ref=e386]: 열기
+                        - link "충청남도선택 안됨" [ref=e387]:
+                          - /url: javascript:;
+                        - generic "선택 안됨" [ref=e901] [cursor=pointer]:
+                          - generic [ref=e390]:
+                            - text: 충청남도
+                            - generic [ref=e391]: 선택 안됨
+                      - listitem [ref=e392]:
+                        - link "열기" [ref=e393] [cursor=pointer]:
+                          - /url: javascript:;
+                          - generic [ref=e394]: 열기
+                        - link "충청북도선택 안됨" [ref=e395]:
+                          - /url: javascript:;
+                        - generic "선택 안됨" [ref=e902] [cursor=pointer]:
+                          - generic [ref=e398]:
+                            - text: 충청북도
+                            - generic [ref=e399]: 선택 안됨
+              - list [ref=e592]:
+                - listitem [ref=e593]:
+                  - link "열기" [ref=e594] [cursor=pointer]:
+                    - /url: javascript:;
+                    - generic [ref=e595]: 열기
+                  - link "선택 안됨" [ref=e596]:
+                    - /url: javascript:;
+                  - link "전체 선택 됨" [active] [ref=e903] [cursor=pointer]:
+                    - /url: javascript:;
+                    - generic [ref=e599]:
+                      - text: 전체
+                      - generic [ref=e600]: 선택 됨
+                  - list [ref=e601]:
+                    - listitem [ref=e602]:
+                      - link "열기" [ref=e603] [cursor=pointer]:
+                        - /url: javascript:;
+                        - generic [ref=e604]: 열기
+                      - link "선택 안됨" [ref=e605]:
+                        - /url: javascript:;
+                      - link "기온 선택 안됨" [ref=e606] [cursor=pointer]:
+                        - /url: javascript:;
+                        - generic [ref=e608]:
+                          - text: 기온
+                          - generic [ref=e609]: 선택 안됨
+                      - list [ref=e610]:
+                        - listitem [ref=e611]:
+                          - link "선택 안됨" [ref=e613]:
+                            - /url: javascript:;
+                          - link "평균기온 선택 안됨" [ref=e614] [cursor=pointer]:
+                            - /url: javascript:;
+                            - generic [ref=e615]:
+                              - text: 평균기온
+                              - generic [ref=e616]: 선택 안됨
+                        - listitem [ref=e617]:
+                          - link "선택 안됨" [ref=e619]:
+                            - /url: javascript:;
+                          - link "최저기온 선택 안됨" [ref=e620] [cursor=pointer]:
+                            - /url: javascript:;
+                            - generic [ref=e621]:
+                              - text: 최저기온
+                              - generic [ref=e622]: 선택 안됨
+                        - listitem [ref=e623]:
+                          - link "선택 안됨" [ref=e625]:
+                            - /url: javascript:;
+                          - link "최저기온 시각 선택 안됨" [ref=e626] [cursor=pointer]:
+                            - /url: javascript:;
+                            - generic [ref=e627]:
+                              - text: 최저기온 시각
+                              - generic [ref=e628]: 선택 안됨
+                        - listitem [ref=e629]:
+                          - link "선택 안됨" [ref=e631]:
+                            - /url: javascript:;
+                          - link "최고기온 선택 안됨" [ref=e632] [cursor=pointer]:
+                            - /url: javascript:;
+                            - generic [ref=e633]:
+                              - text: 최고기온
+                              - generic [ref=e634]: 선택 안됨
+                        - listitem [ref=e635]:
+                          - link "선택 안됨" [ref=e637]:
+                            - /url: javascript:;
+                          - link "최고기온 시각 선택 안됨" [ref=e638] [cursor=pointer]:
+                            - /url: javascript:;
+                            - generic [ref=e639]:
+                              - text: 최고기온 시각
+                              - generic [ref=e640]: 선택 안됨
+                    - listitem [ref=e641]:
+                      - link "열기" [ref=e642] [cursor=pointer]:
+                        - /url: javascript:;
+                        - generic [ref=e643]: 열기
+                      - link "선택 안됨" [ref=e644]:
+                        - /url: javascript:;
+                      - link "강수량 선택 안됨" [ref=e645] [cursor=pointer]:
+                        - /url: javascript:;
+                        - generic [ref=e647]:
+                          - text: 강수량
+                          - generic [ref=e648]: 선택 안됨
+                      - list [ref=e649]:
+                        - listitem [ref=e650]:
+                          - link "선택 안됨" [ref=e652]:
+                            - /url: javascript:;
+                          - link "일강수량 선택 안됨" [ref=e653] [cursor=pointer]:
+                            - /url: javascript:;
+                            - generic [ref=e654]:
+                              - text: 일강수량
+                              - generic [ref=e655]: 선택 안됨
+                    - listitem [ref=e656]:
+                      - link "열기" [ref=e657] [cursor=pointer]:
+                        - /url: javascript:;
+                        - generic [ref=e658]: 열기
+                      - link "선택 안됨" [ref=e659]:
+                        - /url: javascript:;
+                      - link "바람 선택 안됨" [ref=e660] [cursor=pointer]:
+                        - /url: javascript:;
+                        - generic [ref=e662]:
+                          - text: 바람
+                          - generic [ref=e663]: 선택 안됨
+                      - list [ref=e664]:
+                        - listitem [ref=e665]:
+                          - link "선택 안됨" [ref=e667]:
+                            - /url: javascript:;
+                          - link "최대 순간 풍속 선택 안됨" [ref=e668] [cursor=pointer]:
+                            - /url: javascript:;
+                            - generic [ref=e669]:
+                              - text: 최대 순간 풍속
+                              - generic [ref=e670]: 선택 안됨
+                        - listitem [ref=e671]:
+                          - link "선택 안됨" [ref=e673]:
+                            - /url: javascript:;
+                          - link "최대 순간풍속 시각 선택 안됨" [ref=e674] [cursor=pointer]:
+                            - /url: javascript:;
+                            - generic [ref=e675]:
+                              - text: 최대 순간풍속 시각
+                              - generic [ref=e676]: 선택 안됨
+                        - listitem [ref=e677]:
+                          - link "선택 안됨" [ref=e679]:
+                            - /url: javascript:;
+                          - link "평균 풍속 선택 안됨" [ref=e680] [cursor=pointer]:
+                            - /url: javascript:;
+                            - generic [ref=e681]:
+                              - text: 평균 풍속
+                              - generic [ref=e682]: 선택 안됨
+                        - listitem [ref=e683]:
+                          - link "선택 안됨" [ref=e685]:
+                            - /url: javascript:;
+                          - link "최대 순간 풍속 풍향 선택 안됨" [ref=e686] [cursor=pointer]:
+                            - /url: javascript:;
+                            - generic [ref=e687]:
+                              - text: 최대 순간 풍속 풍향
+                              - generic [ref=e688]: 선택 안됨
+              - generic [ref=e503]: 지역
+              - textbox "지역"
+              - generic [ref=e504]: 요소
+              - textbox "요소"
+            - button "> 조 회" [ref=e506] [cursor=pointer]
+        - generic [ref=e507]:
+          - generic [ref=e508]:
+            - heading "자료보기" [level=4] [ref=e509]
+            - generic [ref=e510]:
+              - link "CSV" [ref=e511] [cursor=pointer]:
+                - /url: "#"
+              - link "Excel" [ref=e512] [cursor=pointer]:
+                - /url: "#"
+          - table "방재기상관측(AWS) 자료 조회 결과 - 지점, 시간," [ref=e515]:
+            - caption [ref=e516]: 방재기상관측(AWS) 자료 조회 결과 - 지점, 시간,
+            - rowgroup [ref=e517]:
+              - row "지점 시간" [ref=e518]:
+                - columnheader "지점" [ref=e519]
+                - columnheader "시간" [ref=e520]
+                - columnheader [ref=e521]
+            - rowgroup
+      - generic [ref=e523]:
+        - generic [ref=e524]:
+          - heading "평가하기 :" [level=4] [ref=e525]
+          - generic [ref=e526]: 5점 만점
+          - list [ref=e527]:
+            - listitem [ref=e528]:
+              - radio "1점" [ref=e529] [cursor=pointer]
+              - generic [ref=e531] [cursor=pointer]: 1점
+            - listitem [ref=e532]:
+              - radio "2점" [ref=e533] [cursor=pointer]
+              - generic [ref=e535] [cursor=pointer]: 2점
+            - listitem [ref=e536]:
+              - radio "3점" [ref=e537] [cursor=pointer]
+              - generic [ref=e539] [cursor=pointer]: 3점
+            - listitem [ref=e540]:
+              - radio "4점" [ref=e541] [cursor=pointer]
+              - generic [ref=e543] [cursor=pointer]: 4점
+            - listitem [ref=e544]:
+              - radio "5점" [checked] [ref=e545] [cursor=pointer]
+              - generic [ref=e547] [cursor=pointer]: 5점
+        - generic [ref=e548]:
+          - generic [ref=e549]:
+            - generic [ref=e550]: 평가 작성
+            - textbox "평가 작성" [ref=e551]
+          - button "등록" [ref=e552] [cursor=pointer]
+  - contentinfo [ref=e553]:
+    - generic [ref=e554]:
+      - generic [ref=e556]: 기상청 국가기후데이터센터
+      - generic [ref=e557]:
+        - list [ref=e558]:
+          - listitem [ref=e559]:
+            - link "개인정보 처리방침" [ref=e560] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=e561]:
+            - link "저작권 보호 및 정책" [ref=e562] [cursor=pointer]:
+              - /url: /cmmn/static/staticPage.do?page=pageCr
+          - listitem [ref=e563]:
+            - link "웹접근성정책" [ref=e564] [cursor=pointer]:
+              - /url: /cmmn/static/staticPage.do?page=pageWa
+          - listitem [ref=e565]:
+            - link "찾아오시는 길" [ref=e566] [cursor=pointer]:
+              - /url: /cmmn/static/staticPage.do?page=pageMap
+          - listitem [ref=e567]:
+            - link "데이터품질대화방" [ref=e568] [cursor=pointer]:
+              - /url: /community/selectErrorDataList.do?pgmNo=141
+          - listitem [ref=e569]:
+            - link "홈페이지 불편 신고" [ref=e570] [cursor=pointer]:
+              - /url: /community/board/selectBoardList.do?bbrdTypeNo=222&pgmNo=139
+        - generic [ref=e571]:
+          - generic [ref=e572]: (35208)대전광역시 서구 청사로 189 정부대전청사 1동 14층
+          - generic [ref=e573]: "기상자료상담문의 : 042-481-7503"
+        - paragraph [ref=e574]: Copyright(c)2015 KMA. All Rights Reserved.
+      - generic [ref=e575]:
+        - generic [ref=e576]:
+          - generic [ref=e577]: 사이트 바로가기
+          - combobox "사이트 바로가기" [ref=e578] [cursor=pointer]:
+            - option "사이트 바로가기" [selected]
+            - option "기상청"
+            - option "날씨누리"
+            - option "공공데이터포털"
+            - option "기후정보포털"
+            - option "기상청 전자민원"
+            - option "국가기상위성센터"
+          - generic [ref=e579]: WMO 세계자료센터
+          - combobox "WMO 세계자료센터" [ref=e580] [cursor=pointer]:
+            - option "WMO 세계자료센터" [selected]
+            - option "온실가스"
+            - option "반응가스/에어로졸"
+            - option "대기복사"
+            - option "오존·자외선"
+            - option "총대기침적"
+            - option "원격탐사"
+          - button "이동" [ref=e581] [cursor=pointer]
+        - link "공공누리 공공저작물 자유이용허 - 출처표시" [ref=e583] [cursor=pointer]:
+          - /url: http://www.kogl.or.kr/info/license.do
+          - img "공공누리 공공저작물 자유이용허 - 출처표시" [ref=e584]

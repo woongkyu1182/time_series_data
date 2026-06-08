@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:ncpms.rda.go.kr)",
+      "WebFetch(domain:data.kma.go.kr)",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_snapshot",
+      "mcp__playwright__browser_click",
+      "mcp__playwright__browser_network_requests",
+      "mcp__playwright__browser_evaluate",
+      "WebFetch(domain:apihub.kma.go.kr)",
+      "Bash(pip install *)",
+      "Bash(python3 -c \"import requests, pandas; print\\('OK'\\)\")",
+      "Bash(python3 scripts/01_collect_pest.py)",
+      "mcp__playwright__browser_select_option",
+      "mcp__playwright__browser_type",
+      "mcp__playwright__browser_wait_for",
+      "mcp__playwright__browser_console_messages",
+      "mcp__playwright__browser_press_key",
+      "Bash(python scripts/02_collect_weather.py)",
+      "Bash(python3 scripts/02_collect_weather.py)",
+      "Bash(ls -la ~/Downloads/*.csv 2>/dev/null | tail -5; ls -la ~/Downloads/ | grep -i \"kma\\\\|aws\\\\|기상\\\\|weather\\\\|2026\" | tail -10)"
+    ]
+  }
+}

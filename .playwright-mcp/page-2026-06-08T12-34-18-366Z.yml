@@ -1,0 +1,169 @@
+- generic [ref=e3]:
+  - navigation [ref=e4]:
+    - paragraph [ref=e5] [cursor=pointer]
+    - list [ref=e6]:
+      - listitem [ref=e7]:
+        - link "지상관측" [ref=e8] [cursor=pointer]:
+          - /url: /apiList.do?seqApi=2
+      - listitem [ref=e9]:
+        - link "해양관측" [ref=e10] [cursor=pointer]:
+          - /url: /apiList.do?seqApi=3
+      - listitem [ref=e11]:
+        - link "고층관측" [ref=e12] [cursor=pointer]:
+          - /url: /apiList.do?seqApi=4
+      - listitem [ref=e13]:
+        - link "레이더" [ref=e14] [cursor=pointer]:
+          - /url: /apiList.do?seqApi=5
+      - listitem [ref=e15]:
+        - link "위성" [ref=e16] [cursor=pointer]:
+          - /url: /apiList.do?seqApi=6
+      - listitem [ref=e17]:
+        - link "지진/화산" [ref=e18] [cursor=pointer]:
+          - /url: /apiList.do?seqApi=7
+      - listitem [ref=e19]:
+        - link "태풍" [ref=e20] [cursor=pointer]:
+          - /url: /apiList.do?seqApi=8
+      - listitem [ref=e21]:
+        - link "수치모델" [ref=e22] [cursor=pointer]:
+          - /url: /apiList.do?seqApi=9
+      - listitem [ref=e23]:
+        - link "예특보" [ref=e24] [cursor=pointer]:
+          - /url: /apiList.do?seqApi=10
+      - listitem [ref=e25]:
+        - link "융합기상" [ref=e26] [cursor=pointer]:
+          - /url: /apiList.do?seqApi=971
+      - listitem [ref=e27]:
+        - link "항공기상" [ref=e28] [cursor=pointer]:
+          - /url: /apiList.do?seqApi=14
+      - listitem [ref=e29]:
+        - link "세계기상" [ref=e30] [cursor=pointer]:
+          - /url: /apiList.do?seqApi=12
+      - listitem [ref=e31]:
+        - link "산업특화" [ref=e32] [cursor=pointer]:
+          - /url: /specialApiList.do
+      - listitem [ref=e33]:
+        - generic [ref=e34] [cursor=pointer]: 1:1문의
+      - listitem [ref=e35]:
+        - link "대용량 API 신청" [ref=e36] [cursor=pointer]:
+          - /url: "#"
+  - generic [ref=e37]:
+    - generic [ref=e38]:
+      - generic [ref=e39] [cursor=pointer]: 로그인
+      - link "이용안내" [ref=e40] [cursor=pointer]:
+        - /url: apiInfo.do
+      - generic [ref=e41] [cursor=pointer]: 1:1문의
+    - iframe [ref=e42]:
+      - generic [ref=f4e3]:
+        - generic [ref=f4e4]:
+          - generic [ref=f4e6]:
+            - paragraph [ref=f4e7]: 기상청 API허브
+            - paragraph [ref=f4e8]: 국민을 위한 기상기후데이터를 직접 만나보세요
+            - paragraph [ref=f4e9]:
+              - text: 일상 생활에 꼭 필요한 날씨, 누구나 원하는 날씨데이터를 활용하여
+              - text: 새로운 가치를 창출할 수 있도록 기상청이 API허브를 통해
+              - text: 방대한 기상기후데이터를 손쉽게 제공합니다
+          - generic:
+            - generic [ref=f4e10]:
+              - generic:
+                - heading "인기 API" [level=3] [ref=f4e11]
+                - list:
+                  - listitem [ref=f4e12]:
+                    - link "지상관측 AWS 매분자료" [ref=f4e13] [cursor=pointer]:
+                      - /url: /apiList.do?seqApi=2&seqApiSub=239&apiMov=1. AWS2 포맷 매분자료 조회
+                      - generic [ref=f4e14]: 지상관측
+                      - text: AWS 매분자료
+                  - listitem [ref=f4e15]:
+                    - link "융합기상 고해상도 격자자료" [ref=f4e16] [cursor=pointer]:
+                      - /url: "/apiList.do?seqApi=971&seqApiSub=936&apiMov=1. 고해상도 격자자료 조회(해상도: 500m)"
+                      - generic [ref=f4e17]: 융합기상
+                      - text: 고해상도 격자자료
+                  - listitem [ref=f4e18]:
+                    - link "레이더 레이더합성자료" [ref=f4e19] [cursor=pointer]:
+                      - /url: /apiList.do?seqApi=5&seqApiSub=266&apiMov=1. 레이더합성자료 다운로드
+                      - generic [ref=f4e20]: 레이더
+                      - text: 레이더합성자료
+                  - listitem [ref=f4e21]:
+                    - link "위성 GK2A 기상산출물" [ref=f4e22] [cursor=pointer]:
+                      - /url: /apiList.do?seqApi=6&seqApiSub=271&apiMov=2. 천리안 2A호 기상산출물 조회
+                      - generic [ref=f4e23]: 위성
+                      - text: GK2A 기상산출물
+                  - listitem [ref=f4e24]:
+                    - link "예특보 동네예보 조회" [ref=f4e25] [cursor=pointer]:
+                      - /url: /apiList.do?seqApi=10&seqApiSub=286&apiMov=4. 동네예보(초단기실황·초단기예보·단기예보) 조회
+                      - generic [ref=f4e26]: 예특보
+                      - text: 동네예보 조회
+                  - listitem [ref=f4e27]:
+                    - link "수치모델 수치모델 경량화" [ref=f4e28] [cursor=pointer]:
+                      - /url: /apiList.do?seqApi=9&seqApiSub=278&apiMov=1. 수치모델 경량화 다운로드
+                      - generic [ref=f4e29]: 수치모델
+                      - text: 수치모델 경량화
+            - generic [ref=f4e31]:
+              - heading "최신 API" [level=3] [ref=f4e32]
+              - list [ref=f4e33]:
+                - listitem [ref=f4e34]:
+                  - link "융합기상 도로기상관측정보" [ref=f4e35] [cursor=pointer]:
+                    - /url: /apiList.do?seqApi=971&seqApiSub=293&apiMov=3. 도로기상관측정보
+                    - generic [ref=f4e36]: 융합기상
+                    - text: 도로기상관측정보
+                - listitem [ref=f4e37]:
+                  - link "수치모델 KIM 수치모델" [ref=f4e38] [cursor=pointer]:
+                    - /url: /apiList.do?seqApi=9&seqApiSub=278&apiMov=2. 한국형수치예보모델(KIM) 자료 조회
+                    - generic [ref=f4e39]: 수치모델
+                    - text: KIM 수치모델
+                - listitem [ref=f4e40]:
+                  - link "융합기상 도로위험기상정보" [ref=f4e41] [cursor=pointer]:
+                    - /url: /apiList.do?seqApi=971&seqApiSub=293&apiMov=2. 도로위험기상정보
+                    - generic [ref=f4e42]: 융합기상
+                    - text: 도로위험기상정보
+            - link "산업특화 API" [ref=f4e44] [cursor=pointer]:
+              - /url: /specialApiList.do
+              - img "산업특화 API" [ref=f4e45]
+            - link "기상기후데이터위키" [ref=f4e47] [cursor=pointer]:
+              - /url: https://datawiki.kma.go.kr
+              - img "기상기후데이터위키" [ref=f4e48]
+          - generic [ref=f4e49]:
+            - generic [ref=f4e51] [cursor=pointer]:
+              - heading "지상관측" [level=4] [ref=f4e52]
+              - paragraph [ref=f4e53]: 목측과 자동기상관측장비, 황사관측장비 등으로 관측한 일기현상, 기온, 강수, 바람, 황사, 자외선 등의 데이터를 제공합니다.
+            - generic [ref=f4e55] [cursor=pointer]:
+              - heading "해양관측" [level=4] [ref=f4e56]
+              - paragraph [ref=f4e57]: 해양기상부이, 등표기상관측장비, 파고부이 등으로 관측한 파고, 파주기, 파향, 수온 등의 데이터를 제공합니다.
+            - generic [ref=f4e59] [cursor=pointer]:
+              - heading "고층관측" [level=4] [ref=f4e60]
+              - paragraph [ref=f4e61]: 레윈존데, 연직바람관측장비 등으로 관측한 상층고도별 기온, 습도, 풍향, 풍속 등의 데이터를 제공합니다.
+            - generic [ref=f4e63] [cursor=pointer]:
+              - heading "레이더" [level=4] [ref=f4e64]
+              - paragraph [ref=f4e65]: 지점별 데이터와 이를 합성한 강수지역, 강수세기, 이동속도 등의 데이터를 영상자료와 데이터파일로 제공합니다.
+            - generic [ref=f4e67] [cursor=pointer]:
+              - heading "위성" [level=4] [ref=f4e68]
+              - paragraph [ref=f4e69]: 적외, 가시, 수증기 등 16개 채널로 관측한 기본 관측데이터와 지표면온도, 산불탐지 등 46종의 기상산출물데이터를 영상자료와 데이터파일로 제공합니다.
+            - generic [ref=f4e71] [cursor=pointer]:
+              - heading "지진/화산" [level=4] [ref=f4e72]
+              - paragraph [ref=f4e73]: 국내·외에서 발생한 지진의 위치, 규모, 진도, 발생시각 등의 데이터와 화산의 분화시각, 위치, 분연주높이 등의 데이터를 제공합니다.
+            - generic [ref=f4e75] [cursor=pointer]:
+              - heading "태풍" [level=4] [ref=f4e76]
+              - paragraph [ref=f4e77]: 북서태평양에서 발생한 태풍 및 열대저압부의 위치, 발생·소멸일, 중심기압, 진행방향·속도 등의 데이터를 제공합니다.
+            - generic [ref=f4e79] [cursor=pointer]:
+              - heading "수치모델" [level=4] [ref=f4e80]
+              - paragraph [ref=f4e81]: 통합모델(UM)과 한국형수치예보모델(KIM)로 생산한 전구·지역·국지예보모델 예측데이터를 영상자료와 데이터파일로 제공합니다.
+            - generic [ref=f4e83] [cursor=pointer]:
+              - heading "예특보" [level=4] [ref=f4e84]
+              - paragraph [ref=f4e85]: 초단기, 단기, 중기예보의 기온, 바람, 강수량 등 데이터를 제공하며, 폭염, 한파, 호우 등 10종의 기상특보(주의보, 경보) 데이터를 제공합니다.
+            - generic [ref=f4e87] [cursor=pointer]:
+              - heading "융합기상" [level=4] [ref=f4e88]
+              - paragraph [ref=f4e89]: 기상기후데이터와 에너지, 생활, 교통, 산업 등 타분야 데이터를 융합하거나, 융합에 특화된 데이터를 제공합니다.
+            - generic [ref=f4e91] [cursor=pointer]:
+              - heading "항공기상" [level=4] [ref=f4e92]
+              - paragraph [ref=f4e93]: 공항 근처의 관측과 예보, 특보 데이터를 제공합니다.
+            - generic [ref=f4e95] [cursor=pointer]:
+              - heading "세계기상" [level=4] [ref=f4e96]
+              - paragraph [ref=f4e97]: 세계기상통신망(GTS)과 국외기관에서 수집한 전세계의 지상·고층·해양기상관측·통계 데이터를 제공합니다.
+        - contentinfo [ref=f4e98]:
+          - generic [ref=f4e99]:
+            - paragraph [ref=f4e100]:
+              - text: "Copyright(c) KMA. All Rights Reserved. 연락처 : kmadatahub@korea.kr"
+              - link "개인정보 처리방침" [ref=f4e101] [cursor=pointer]:
+                - /url: /personalInfo.do
+            - link "공공누리 공공저작물 자유이용허 - 출처표시" [ref=f4e102] [cursor=pointer]:
+              - /url: http://www.kogl.or.kr/info/license.do
+              - img "공공누리 공공저작물 자유이용허 - 출처표시" [ref=f4e103]

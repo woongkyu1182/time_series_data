@@ -1,0 +1,6 @@
+- paragraph [ref=e5]:
+  - img "공사중" [ref=e6]
+  - text: 컨텐츠 내용이 준비가 되지 않았습니다.
+  - text: 가능한 빠른 시일에 업데이트 하도록 하겠습니다.
+  - link "메인으로가기" [ref=e7] [cursor=pointer]:
+    - /url: /

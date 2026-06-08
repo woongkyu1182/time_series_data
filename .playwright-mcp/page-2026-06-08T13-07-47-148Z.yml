@@ -1,0 +1,241 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic:
+      - strong [ref=e4]: 바로가기 목록
+      - list:
+        - listitem:
+          - link "주메뉴 바로가기":
+            - /url: "#gnb"
+        - listitem:
+          - link "본문 바로가기":
+            - /url: "#contents"
+    - generic [ref=e6]:
+      - heading "기상청 기상자료개방포털" [level=1] [ref=e7]:
+        - link "기상청 기상자료개방포털" [ref=e8] [cursor=pointer]:
+          - /url: /cmmn/main.do
+          - img "기상청" [ref=e9]
+          - img "기상자료개방포털" [ref=e10]
+      - generic [ref=e11]:
+        - link "국가기후데이터센터 소개" [ref=e12] [cursor=pointer]:
+          - /url: /cmmn/static/staticPage.do?page=orgIntro&pgmNo=700
+        - list [ref=e13]:
+          - link "기상자료개방포털이란?" [ref=e14] [cursor=pointer]:
+            - /url: /cmmn/static/staticPage.do?page=intro
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - button "글자 크게 보기" [ref=e17] [cursor=pointer]:
+              - generic [ref=e18]: 글자 크게 보기
+          - listitem [ref=e19]:
+            - button "글자 작게 보기" [ref=e20] [cursor=pointer]:
+              - generic [ref=e21]: 글자 작게 보기
+        - list [ref=e22]:
+          - listitem [ref=e224]:
+            - link "마이페이지" [ref=e225] [cursor=pointer]:
+              - /url: /mypage/member/updateMyInfo.do?pgmNo=76
+          - listitem [ref=e226]:
+            - link "로그아웃" [ref=e227] [cursor=pointer]:
+              - /url: /login/logout.do
+          - listitem [ref=e25]:
+            - link "사이트맵" [ref=e26] [cursor=pointer]:
+              - /url: /cmmn/siteMap.do
+          - listitem [ref=e27]:
+            - link "즐겨찾기" [ref=e28] [cursor=pointer]:
+              - /url: javascript:;
+          - listitem [ref=e29]:
+            - link "ENG(info)" [ref=e30] [cursor=pointer]:
+              - /url: /resources/html/en/aowdp.html
+    - generic [ref=e32]:
+      - heading "기상청 날씨데이터 서비스 기상자료개방포털" [level=3] [ref=e33]:
+        - generic [ref=e34]: 기상청 날씨데이터 서비스
+        - strong [ref=e35]:
+          - emphasis [ref=e36]: 기상
+          - text: 자료개방포털
+      - generic [ref=e37]:
+        - generic [ref=e38]: 통합 검색
+        - generic [ref=e39]:
+          - textbox "통합 검색" [ref=e41]:
+            - /placeholder: "'관측'을 검색하세요"
+          - button "검색" [ref=e42] [cursor=pointer]:
+            - generic [ref=e43]: 검색
+        - generic [ref=e44]:
+          - generic [ref=e45]: 인기 검색어
+          - combobox "인기 검색어" [ref=e46] [cursor=pointer]:
+            - option "인기검색어" [selected]
+            - option "1. 종관기상관측(ASOS)"
+            - option "3. 방재기상관측(AWS)"
+            - option "4. 폭염"
+            - option "5. 공공기관 기상관측"
+            - option "6. 표준강수지수"
+            - option "7. 태풍정보"
+            - option "8. 해양기상부이"
+            - option "9. 레윈존데"
+            - option "10. 기상특보"
+          - button "검색" [ref=e47] [cursor=pointer]:
+            - generic [ref=e48]: 검색
+    - navigation [ref=e49]:
+      - heading "사이트 메뉴" [level=2] [ref=e50]
+      - generic [ref=e51]:
+        - list [ref=e52]:
+          - listitem [ref=e53]:
+            - link "데이터" [ref=e54] [cursor=pointer]:
+              - /url: /data/grnd/selectAsosRltmList.do?pgmNo=36
+            - text: "- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -"
+          - listitem [ref=e55]:
+            - link "API" [ref=e56] [cursor=pointer]:
+              - /url: https://apihub.kma.go.kr
+          - listitem [ref=e57]:
+            - link "기후통계분석" [ref=e58] [cursor=pointer]:
+              - /url: /stcs/grnd/grndTaList.do?pgmNo=70
+            - text: "- - - - - - - - - - - - - - - - - - - - - - - - - - -"
+          - listitem [ref=e59]:
+            - link "간행물" [ref=e60] [cursor=pointer]:
+              - /url: /data/publication/publicationAsosList.do?pgmNo=143
+            - text: "- - - - - - - - - - - -"
+          - listitem [ref=e61]:
+            - link "소통과 참여" [ref=e62] [cursor=pointer]:
+              - /url: /community/board/selectBoardList.do?bbrdTypeNo=2&pgmNo=40
+          - listitem [ref=e63]:
+            - link "기상현상증명" [ref=e64] [cursor=pointer]:
+              - /url: http://minwon.kma.go.kr
+        - link "전체메뉴 열기/닫기" [ref=e65] [cursor=pointer]:
+          - /url: javascript:;
+          - generic [ref=e66]: 전체메뉴 열기/닫기
+  - generic [ref=e69]:
+    - generic [ref=e70]:
+      - generic [ref=e71]:
+        - link "데이터 전체보기" [ref=e73] [cursor=pointer]:
+          - /url: javascript:;
+          - generic [ref=e74]:
+            - text: 데이터
+            - text: 전체보기
+        - generic [ref=e75]:
+          - link "관측" [ref=e78] [cursor=pointer]:
+            - /url: javascript:;
+          - link "예·특보" [ref=e81] [cursor=pointer]:
+            - /url: javascript:;
+          - link "지진화산" [ref=e84] [cursor=pointer]:
+            - /url: javascript:;
+          - link "기후통계" [ref=e87] [cursor=pointer]:
+            - /url: javascript:;
+          - generic [ref=e90]:
+            - strong [ref=e91]: 대용량
+            - list [ref=e92]:
+              - listitem [ref=e93]:
+                - link "기상위성" [ref=e94] [cursor=pointer]:
+                  - /url: /data/rmt/rmtList.do?code=21&pgmNo=683
+              - listitem [ref=e95]:
+                - link "수치모델" [ref=e96] [cursor=pointer]:
+                  - /url: /data/rmt/rmtList.do?code=312&pgmNo=64
+              - listitem [ref=e97]:
+                - link "기상레이더" [ref=e98] [cursor=pointer]:
+                  - /url: /data/rmt/rmtList.do?code=10&pgmNo=61
+        - link "지도로 찾기" [ref=e100] [cursor=pointer]:
+          - /url: /data/grnd/selectAsosRltmList.do?pgmNo=36&openPopup=Y
+          - generic [ref=e101]: 지도로 찾기
+      - generic [ref=e102]:
+        - tabpanel [ref=e107] [cursor=pointer]:
+          - generic [ref=e108]:
+            - generic:
+              - img "설문조사" [ref=e109]
+              - img "기상청 API허브" [ref=e110]
+              - img "설문조사" [ref=e111]
+              - img "기상청 API허브" [ref=e112]
+          - generic:
+            - generic [ref=e113]:
+              - link "1" [ref=e115]:
+                - /url: ""
+              - link "2" [ref=e117]:
+                - /url: ""
+            - generic [ref=e118]:
+              - link "Start" [ref=e120]:
+                - /url: ""
+              - link "Stop" [ref=e122]:
+                - /url: ""
+        - generic [ref=e123]:
+          - 'link "新 기후평년값 (`91~`20) 상세 조회 서비스" [ref=e125] [cursor=pointer]':
+            - /url: /normals/index.do
+            - generic [ref=e127]:
+              - strong [ref=e128]: 新
+              - text: "기후평년값 (`91~`20) 상세 조회 서비스"
+          - link "데이터 카탈로그" [ref=e130] [cursor=pointer]:
+            - /url: /catalog/schem/selectCatalogList.do?pgmNo=39
+            - generic [ref=e131]: 데이터 카탈로그
+          - link "기상자료 개방포털 사용법" [ref=e133] [cursor=pointer]:
+            - /url: /resources/contents/main/202102_Guide_dataKMA.pdf
+            - generic [ref=e134]:
+              - emphasis [ref=e135]: 기상자료 개방포털
+              - text: 사용법
+    - generic [ref=e136]:
+      - heading "새 로 운 서비스" [level=1] [ref=e137]:
+        - emphasis [ref=e138]: 새
+        - emphasis [ref=e139]: 로
+        - emphasis [ref=e140]: 운
+        - text: 서비스
+      - generic [ref=e142]:
+        - link "고해상도 격자데이터 제공 기상관측자료에 지형효과를 반영한 3차원 객관분석 기법을 적용하여 생산한 분석자료를 제공합니다." [ref=e144] [cursor=pointer]:
+          - /url: https://apihub.kma.go.kr/urlRedirect.do?seqApi=971&seqApiSub=936&apiMov=1
+          - heading "고해상도 격자데이터 제공" [level=2] [ref=e146]
+          - paragraph [ref=e148]: 기상관측자료에 지형효과를 반영한 3차원 객관분석 기법을 적용하여 생산한 분석자료를 제공합니다.
+        - link "세계기상 관측자료 확대 전세계 170여개국 8,700여지점의 기상관측 데이터를 제공합니다." [ref=e150] [cursor=pointer]:
+          - /url: http://data.kma.go.kr/data/ogd/selectGtsRltmList.do?pgmNo=658
+          - heading "세계기상 관측자료 확대" [level=2] [ref=e152]
+          - paragraph [ref=e154]: 전세계 170여개국 8,700여지점의 기상관측 데이터를 제공합니다.
+        - link "대용량 API 서비스 API를 통한 장기간 과거 데이터 및 대용량 격자 데이터 제공을 위해 대용량 API 서비스를 제공합니다." [ref=e156] [cursor=pointer]:
+          - /url: https://apihub.kma.go.kr/notice.do?seqNotice=23
+          - heading "대용량 API 서비스" [level=2] [ref=e158]
+          - paragraph [ref=e160]: API를 통한 장기간 과거 데이터 및 대용량 격자 데이터 제공을 위해 대용량 API 서비스를 제공합니다.
+        - link "기상기후데이터위키 기상청 데이터를 다루는 지식과 방법을 제공합니다." [ref=e162] [cursor=pointer]:
+          - /url: https://datawiki.kma.go.kr
+          - heading "기상기후데이터위키" [level=2] [ref=e164]
+          - paragraph [ref=e166]: 기상청 데이터를 다루는 지식과 방법을 제공합니다.
+  - contentinfo [ref=e167]:
+    - generic [ref=e168]:
+      - generic [ref=e170]: 기상청 국가기후데이터센터
+      - generic [ref=e171]:
+        - list [ref=e172]:
+          - listitem [ref=e173]:
+            - link "개인정보 처리방침" [ref=e174] [cursor=pointer]:
+              - /url: "#"
+          - listitem [ref=e175]:
+            - link "저작권 보호 및 정책" [ref=e176] [cursor=pointer]:
+              - /url: /cmmn/static/staticPage.do?page=pageCr
+          - listitem [ref=e177]:
+            - link "웹접근성정책" [ref=e178] [cursor=pointer]:
+              - /url: /cmmn/static/staticPage.do?page=pageWa
+          - listitem [ref=e179]:
+            - link "찾아오시는 길" [ref=e180] [cursor=pointer]:
+              - /url: /cmmn/static/staticPage.do?page=pageMap
+          - listitem [ref=e181]:
+            - link "데이터품질대화방" [ref=e182] [cursor=pointer]:
+              - /url: /community/selectErrorDataList.do?pgmNo=141
+          - listitem [ref=e183]:
+            - link "홈페이지 불편 신고" [ref=e184] [cursor=pointer]:
+              - /url: /community/board/selectBoardList.do?bbrdTypeNo=222&pgmNo=139
+        - generic [ref=e185]:
+          - generic [ref=e186]: (35208)대전광역시 서구 청사로 189 정부대전청사 1동 14층
+          - generic [ref=e187]: "기상자료상담문의 : 042-481-7503"
+        - paragraph [ref=e188]: Copyright(c)2015 KMA. All Rights Reserved.
+      - generic [ref=e189]:
+        - generic [ref=e190]:
+          - generic [ref=e191]: 국내 관련 사이트
+          - combobox "국내 관련 사이트" [ref=e192] [cursor=pointer]:
+            - option "국내 관련 사이트" [selected]
+            - option "기상청"
+            - option "날씨누리"
+            - option "공공데이터포털"
+            - option "기후정보포털"
+            - option "기상청 전자민원"
+            - option "국가기상위성센터"
+          - generic [ref=e193]: WMO 세계자료센터
+          - combobox "WMO 세계자료센터" [ref=e194] [cursor=pointer]:
+            - option "WMO 세계자료센터" [selected]
+            - option "온실가스"
+            - option "반응가스/에어로졸"
+            - option "대기복사"
+            - option "오존·자외선"
+            - option "총대기침적"
+            - option "원격탐사"
+          - button "이동" [ref=e195] [cursor=pointer]
+        - link "공공누리 공공저작물 자유이용허 - 출처표시" [ref=e197] [cursor=pointer]:
+          - /url: http://www.kogl.or.kr/info/license.do
+          - img "공공누리 공공저작물 자유이용허 - 출처표시" [ref=e198]

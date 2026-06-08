@@ -1,0 +1,435 @@
+- generic [ref=e2]:
+  - generic:
+    - link "본문 바로가기" [ref=e3] [cursor=pointer]:
+      - /url: "#skip_content"
+    - link "주메뉴 바로가기" [ref=e4] [cursor=pointer]:
+      - /url: "#navi"
+  - generic [ref=e9]: 이 누리집은 대한민국 공식 전자정부 누리집입니다.
+  - banner [ref=e10]:
+    - generic [ref=e11]:
+      - generic [ref=e13]:
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - button "화면크기" [ref=e18] [cursor=pointer]: 화면크기
+        - generic [ref=e20]:
+          - heading "국가농작물병해충관리시스템 NCPMS" [level=2] [ref=e21]:
+            - link "국가농작물병해충관리시스템 NCPMS" [ref=e22] [cursor=pointer]:
+              - /url: /npms/
+              - text: 국가농작물병해충관리시스템
+              - generic [ref=e23]: NCPMS
+          - generic [ref=e24]:
+            - button "병해충 검색" [ref=e25] [cursor=pointer]
+            - link "로그인" [ref=e26] [cursor=pointer]:
+              - /url: /npms/AnyIDLoginM.np
+            - button "회원가입" [ref=e27] [cursor=pointer]
+            - button "전체메뉴" [ref=e28] [cursor=pointer]
+      - navigation [ref=e32]:
+        - list [ref=e33]:
+          - listitem [ref=e34]:
+            - link "병해충예찰" [ref=e35] [cursor=pointer]:
+              - /url: "#head_menu"
+              - generic [ref=e36]: 병해충예찰
+          - listitem [ref=e37]:
+            - link "병해충예측" [ref=e38] [cursor=pointer]:
+              - /url: "#head_menu"
+              - generic [ref=e39]: 병해충예측
+          - listitem [ref=e40]:
+            - link "병해충상담" [ref=e41] [cursor=pointer]:
+              - /url: "#head_menu"
+              - generic [ref=e42]: 병해충상담
+          - listitem [ref=e43]:
+            - link "병해충정보" [ref=e44] [cursor=pointer]:
+              - /url: "#head_menu"
+              - generic [ref=e45]: 병해충정보
+          - listitem [ref=e46]:
+            - link "이용안내" [ref=e47] [cursor=pointer]:
+              - /url: "#head_menu"
+              - generic [ref=e48]: 이용안내
+  - generic [ref=e50]:
+    - navigation [ref=e51]:
+      - heading "병해충예찰" [level=2] [ref=e52]
+      - list [ref=e53]:
+        - listitem [ref=e54]:
+          - button "예찰결과" [expanded] [ref=e55] [cursor=pointer]
+          - list [ref=e57]:
+            - listitem [ref=e58]:
+              - link "• 일자별 예찰결과" [ref=e59] [cursor=pointer]:
+                - /url: /npms/PblSvcInfoListR.np
+            - listitem [ref=e60]:
+              - link "• 작물/병해충별 예찰결과" [ref=e61] [cursor=pointer]:
+                - /url: /npms/PblSvcStatRM.np
+    - generic [ref=e62]:
+      - navigation "현재 경로" [ref=e63]:
+        - list [ref=e64]:
+          - listitem [ref=e65]:
+            - link "홈" [ref=e66] [cursor=pointer]:
+              - /url: /npms/
+          - listitem [ref=e67]:
+            - link "병해충예찰" [ref=e68] [cursor=pointer]:
+              - /url: /npms/PredIntroR.np
+        - button "인쇄" [ref=e70] [cursor=pointer]: 인쇄
+      - heading "작물/병해충별 예찰결과" [level=1] [ref=e73]
+      - table [ref=e75]:
+        - rowgroup [ref=e84]:
+          - row "논벼 감 감귤 고추(노지) 고추(시설) 마늘(난지) 마늘(한지) 무(가을무) 무(여름무) 배 작물 깨씨무늬병(감수율) 깨씨무늬병(발생면적율) 깨씨무늬병(발생추정면적) 깨씨무늬병(피해율) 끝동매미충(감수율) 끝동매미충(발생면적율) 끝동매미충(발생추정면적) 끝동매미충(피해율) 먹노린재(감수율) 먹노린재(발생면적율) 병해충 병해충을 선택하세요 연도 연도를 선택하세요 지역" [ref=e302]:
+            - cell "논벼 감 감귤 고추(노지) 고추(시설) 마늘(난지) 마늘(한지) 무(가을무) 무(여름무) 배 작물" [ref=e86]:
+              - generic [ref=e90]:
+                - generic [ref=e91]:
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - table [ref=e92]:
+                    - rowgroup [ref=e94]:
+                      - row [ref=e95]
+                      - row [ref=e96]
+                      - row [ref=e97]
+                      - row [ref=e98]
+                      - row [ref=e99]
+                      - row [ref=e100]
+                      - row [ref=e101]
+                      - row [ref=e102]
+                      - row [ref=e103]
+                      - row [ref=e104]
+                    - rowgroup
+                  - table [ref=e105]:
+                    - rowgroup [ref=e107]:
+                      - row [ref=e108]
+                      - row [ref=e109]
+                      - row [ref=e110]
+                      - row [ref=e111]
+                      - row [ref=e112]
+                      - row [ref=e113]
+                      - row [ref=e114]
+                      - row [ref=e115]
+                      - row [ref=e116]
+                      - row [ref=e117]
+                    - rowgroup
+                  - table [ref=e119]:
+                    - rowgroup [ref=e122]:
+                      - row "논벼" [ref=e123]:
+                        - cell "논벼" [ref=e124]
+                        - cell
+                      - row "감" [ref=e125]:
+                        - cell "감" [ref=e126]
+                        - cell
+                      - row "감귤" [ref=e127]:
+                        - cell "감귤" [ref=e128]
+                        - cell
+                      - row "고추(노지)" [ref=e129]:
+                        - cell "고추(노지)" [ref=e130]
+                        - cell
+                      - row "고추(시설)" [ref=e131]:
+                        - cell "고추(시설)" [ref=e132]
+                        - cell
+                      - row "마늘(난지)" [ref=e133]:
+                        - cell "마늘(난지)" [ref=e134]
+                        - cell
+                      - row "마늘(한지)" [ref=e135]:
+                        - cell "마늘(한지)" [ref=e136]
+                        - cell
+                      - row "무(가을무)" [ref=e137]:
+                        - cell "무(가을무)" [ref=e138]
+                        - cell
+                      - row "무(여름무)" [ref=e139]:
+                        - cell "무(여름무)" [ref=e140]
+                        - cell
+                      - row "배" [ref=e141]:
+                        - cell "배" [ref=e142]
+                        - cell
+                    - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - table [ref=e144]:
+                    - rowgroup [ref=e146]:
+                      - row [ref=e147]
+                    - rowgroup
+                  - table [ref=e148]:
+                    - rowgroup [ref=e150]:
+                      - row [ref=e151]
+                    - rowgroup
+                  - table [ref=e153]:
+                    - rowgroup [ref=e156]:
+                      - row "작물" [ref=e157]:
+                        - cell "작물" [ref=e158]
+                        - cell
+                    - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                - textbox [active] [ref=e160]
+            - cell [ref=e166]:
+              - img [ref=e167]
+            - cell "깨씨무늬병(감수율) 깨씨무늬병(발생면적율) 깨씨무늬병(발생추정면적) 깨씨무늬병(피해율) 끝동매미충(감수율) 끝동매미충(발생면적율) 끝동매미충(발생추정면적) 끝동매미충(피해율) 먹노린재(감수율) 먹노린재(발생면적율) 병해충" [ref=e303]:
+              - generic [ref=e306]:
+                - generic [ref=e307]:
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - table [ref=e308]:
+                    - rowgroup [ref=e310]:
+                      - row [ref=e311]
+                      - row [ref=e312]
+                      - row [ref=e313]
+                      - row [ref=e314]
+                      - row [ref=e315]
+                      - row [ref=e316]
+                      - row [ref=e317]
+                      - row [ref=e318]
+                      - row [ref=e319]
+                      - row [ref=e320]
+                    - rowgroup
+                  - table [ref=e321]:
+                    - rowgroup [ref=e323]:
+                      - row [ref=e324]
+                      - row [ref=e325]
+                      - row [ref=e326]
+                      - row [ref=e327]
+                      - row [ref=e328]
+                      - row [ref=e329]
+                      - row [ref=e330]
+                      - row [ref=e331]
+                      - row [ref=e332]
+                      - row [ref=e333]
+                    - rowgroup
+                  - table [ref=e335]:
+                    - rowgroup [ref=e338]:
+                      - row "깨씨무늬병(감수율)" [ref=e339]:
+                        - cell "깨씨무늬병(감수율)" [ref=e340]
+                        - cell
+                      - row "깨씨무늬병(발생면적율)" [ref=e341]:
+                        - cell "깨씨무늬병(발생면적율)" [ref=e342]
+                        - cell
+                      - row "깨씨무늬병(발생추정면적)" [ref=e343]:
+                        - cell "깨씨무늬병(발생추정면적)" [ref=e344]
+                        - cell
+                      - row "깨씨무늬병(피해율)" [ref=e345]:
+                        - cell "깨씨무늬병(피해율)" [ref=e346]
+                        - cell
+                      - row "끝동매미충(감수율)" [ref=e347]:
+                        - cell "끝동매미충(감수율)" [ref=e348]
+                        - cell
+                      - row "끝동매미충(발생면적율)" [ref=e349]:
+                        - cell "끝동매미충(발생면적율)" [ref=e350]
+                        - cell
+                      - row "끝동매미충(발생추정면적)" [ref=e351]:
+                        - cell "끝동매미충(발생추정면적)" [ref=e352]
+                        - cell
+                      - row "끝동매미충(피해율)" [ref=e353]:
+                        - cell "끝동매미충(피해율)" [ref=e354]
+                        - cell
+                      - row "먹노린재(감수율)" [ref=e355]:
+                        - cell "먹노린재(감수율)" [ref=e356]
+                        - cell
+                      - row "먹노린재(발생면적율)" [ref=e357]:
+                        - cell "먹노린재(발생면적율)" [ref=e358]
+                        - cell
+                    - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - table [ref=e360]:
+                    - rowgroup [ref=e362]:
+                      - row [ref=e363]
+                    - rowgroup
+                  - table [ref=e364]:
+                    - rowgroup [ref=e366]:
+                      - row [ref=e367]
+                    - rowgroup
+                  - table [ref=e369]:
+                    - rowgroup [ref=e372]:
+                      - row "병해충" [ref=e373]:
+                        - cell "병해충" [ref=e374]
+                        - cell
+                    - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                - textbox [ref=e376]
+            - cell [ref=e198]:
+              - img [ref=e199]
+            - cell "병해충을 선택하세요 연도" [ref=e200]:
+              - generic [ref=e384]:
+                - generic [ref=e385]:
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - generic [ref=e386]:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - table [ref=e388]:
+                    - rowgroup [ref=e390]:
+                      - row "병해충을 선택하세요" [ref=e391]:
+                        - cell "병해충을 선택하세요" [ref=e392]
+                    - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - table [ref=e393]:
+                    - rowgroup [ref=e395]:
+                      - row [ref=e396]
+                    - rowgroup
+                  - table [ref=e397]:
+                    - rowgroup [ref=e399]:
+                      - row [ref=e400]
+                    - rowgroup
+                  - table [ref=e402]:
+                    - rowgroup [ref=e405]:
+                      - row "연도" [ref=e406]:
+                        - cell "연도" [ref=e407]
+                        - cell
+                    - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                - textbox [ref=e409]
+            - cell [ref=e230]:
+              - img [ref=e231]
+            - cell "연도를 선택하세요 지역" [ref=e232]:
+              - generic [ref=e412]:
+                - generic [ref=e413]:
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - generic [ref=e414]:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - table [ref=e416]:
+                    - rowgroup [ref=e418]:
+                      - row "연도를 선택하세요" [ref=e419]:
+                        - cell "연도를 선택하세요" [ref=e420]
+                    - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - table [ref=e421]:
+                    - rowgroup [ref=e423]:
+                      - row [ref=e424]
+                    - rowgroup
+                  - table [ref=e425]:
+                    - rowgroup [ref=e427]:
+                      - row [ref=e428]
+                    - rowgroup
+                  - table [ref=e430]:
+                    - rowgroup [ref=e435]:
+                      - row "지역" [ref=e436]:
+                        - cell [ref=e437]:
+                          - checkbox [ref=e439]
+                        - cell "지역" [ref=e440]
+                        - cell [ref=e441]
+                    - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                  - generic:
+                    - table:
+                      - rowgroup
+                      - rowgroup
+                - textbox [ref=e443]
+          - row "엑셀다운로드 조회" [ref=e268]:
+            - cell "엑셀다운로드 조회" [ref=e269]:
+              - paragraph [ref=e270]:
+                - button "엑셀다운로드" [ref=e271] [cursor=pointer]: 엑셀다운로드
+                - button "조회" [ref=e273] [cursor=pointer]: 조회
+          - row [ref=e275]:
+            - cell [ref=e276]
+  - contentinfo [ref=e278]:
+    - generic [ref=e279]:
+      - generic [ref=e281]: 농촌진흥청
+      - generic [ref=e283]:
+        - paragraph [ref=e284]: (54875) 전북특별자치도 전주시 덕진구 농생명로 300 농촌진흥청
+        - list [ref=e285]:
+          - listitem [ref=e286]:
+            - strong [ref=e287]:
+              - text: 농업기술민원상담
+              - generic [ref=e288]: 1544-8572
+            - generic [ref=e289]: (평일 09시~18시)
+          - listitem [ref=e290]:
+            - strong [ref=e291]:
+              - text: 국가농작물병해충관리시스템(NCPMS)문의
+              - generic [ref=e292]: 063-238-1055
+            - generic [ref=e293]: (평일 09시~18시)
+        - paragraph [ref=e294]: 국가농작물병해충관리시스템은 사용자 편의를 위해 1920×1080에 최적화되어 있습니다.
+      - generic [ref=e296]:
+        - generic [ref=e297]:
+          - link "개인정보처리방침" [ref=e298] [cursor=pointer]:
+            - /url: https://www.rda.go.kr/psninfoprot.do
+          - link "자료이용 및 저작권 보호" [ref=e299] [cursor=pointer]:
+            - /url: /npms/DatacprprotM.np
+          - link "이메일무단수집거부" [ref=e300] [cursor=pointer]:
+            - /url: /npms/EmailgathM.np
+        - paragraph [ref=e301]: ⓒ 2025 RURAL DEVELOPMENT ADMINISTRATION. All Rights Reserved.
